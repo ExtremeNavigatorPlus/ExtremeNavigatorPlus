@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm a Information Systems
+# Hey there! 👋 I'm a Asith
 
 ### 💻 Full Stack Developer | Software Engineering Enthusiast
 
