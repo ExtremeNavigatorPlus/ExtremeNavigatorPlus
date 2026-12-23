@@ -3,7 +3,7 @@
 ### 💻 Full Stack Developer | Tech Enthusiast
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Computer+Science+Undergraduate;Building+Real-World+Projects;Always+Learning+Something+New!" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+Real-World+Projects;Always+Learning+Something+New!" />
 </p>
 
 ---
@@ -30,7 +30,7 @@ Information Systems
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=c,java,python,php,javascript,kotlin,dart" />
+  <img src="https://skillicons.dev/icons?i=c,java,python,php,javascript,kotlin" />
 </p>
 
 ### Web Development
