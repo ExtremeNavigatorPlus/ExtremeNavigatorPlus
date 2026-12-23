@@ -22,7 +22,7 @@
 ## 🎓 Education
 
 **University of Colombo School of Computing (UCSC)**  
-Computer Science
+Information Systems
 
 ---
 
@@ -35,7 +35,7 @@ Computer Science
 
 ### Web Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" />
 </p>
 
 ### Database & Tools
