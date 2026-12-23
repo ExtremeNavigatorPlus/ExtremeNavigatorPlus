@@ -1,6 +1,6 @@
 # Hey there! 👋 I'm a Asith
 
-### 💻 Full Stack Developer | Software Engineering Enthusiast
+### 💻 Full Stack Developer | Tech Enthusiast
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Computer+Science+Undergraduate;Building+Real-World+Projects;Always+Learning+Something+New!" />
@@ -10,7 +10,7 @@
 
 ## 🔥 About Me
 
-- 🎓 Computer Science undergraduate at the **University of Colombo School of Computing (UCSC)**.
+- 🎓 Information Systems undergraduate at the **University of Colombo School of Computing (UCSC)**.
 - 💻 Interested in Full Stack Development and Software Engineering.
 - 🌱 Exploring Web Development, Mobile Application Development and IoT.
 - 🚀 Building practical applications through university and personal projects.
@@ -44,9 +44,7 @@ Computer Science
 </p>
 
 ### Currently Exploring
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,angular,spring,flutter,typescript" />
-</p>
+
 
 ---
 
