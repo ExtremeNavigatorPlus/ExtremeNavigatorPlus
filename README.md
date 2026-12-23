@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm a Computer Science Undergraduate
+# Hey there! 👋 I'm a Information Systems
 
 ### 💻 Full Stack Developer | Software Engineering Enthusiast
 
